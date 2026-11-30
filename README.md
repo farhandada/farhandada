@@ -9,7 +9,7 @@
 <table>
 <tr>
 <td width="34%" valign="top">
-<a href="https://github.com/farhandada/quran-app"><img src="assets/layl.png" width="100%" alt="Layl read-along view"></a>
+<a href="https://github.com/farhandada/quran-app"><img src="assets/layl-readalong.png" width="100%" alt="Layl read-along view"></a>
 </td>
 <td valign="top">
 
